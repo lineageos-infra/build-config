@@ -84,7 +84,7 @@ echo "--- Building"
 m otatools-package target-files-package dist check-vintf-all | tee /tmp/android-build.log
 
 echo "--- Uploading"
-s3cmd put out/dist/*target_files*.zip s3://lineageos-temp/${DEVICE}/${BUILD_UUID}/ || true
+s3cmd put out/dist/*target_files*.zip s3://lineageos-temp/${DEVICE}/${BUILD_UUID}/target_files.zip || true
 if [ -f out/soong/.intermediates/build/make/tools/otatools_package/otatools-package/linux_glibc_x86_64/gen/otatools.zip ]; then
   zip -d out/soong/.intermediates/build/make/tools/otatools_package/otatools-package/linux_glibc_x86_64/gen/otatools.zip \
     \*.avbpubkey \*.pem \*.pk8 \
