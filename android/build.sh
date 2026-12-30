@@ -21,7 +21,7 @@ if [ -z "$BUILD_UUID" ]; then
 fi
 
 if [ -z "$REPO_VERSION" ]; then
-  export REPO_VERSION=v2.65
+  export REPO_VERSION=v2.75
 fi
 
 if [ -z "$TYPE" ]; then
